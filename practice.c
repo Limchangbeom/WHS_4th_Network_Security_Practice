@@ -84,7 +84,7 @@ int main()
     char filter_exp[] = "tcp";
     bpf_u_int32 net = 0;
 
-    // Step 1: enp0s3 인터페이스에서 실시간 캡처 세션 열기
+    // Step 1: enp0s3(내 컴퓨터 기준 ens33) 인터페이스에서 실시간 캡처 세션 열기
     handle = pcap_open_live("enp0s3", BUFSIZ, 1, 1000, errbuf);
     if (handle == NULL) {
         fprintf(stderr, "Could not open device enp0s3: %s\n", errbuf);
